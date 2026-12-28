@@ -40,3 +40,28 @@ Run with the same v1.3 instructions, unchanged. I made no edits after seeing the
 - My first grades for set 2 were not posting-only. They mixed in things the grader cannot see: whether I already applied, whether I like the industry, a friend's opinion of an employer. I re-graded five of them posting-only before scoring. The first-pass version, scored against the same grader answers, came out at 4 exact and 6 or 7 within one.
 - Row 16: my grade partly reflects how I feel about the industry, which the grader can't see. Treat it as less reliable than the others.
 - One person (me) graded all twenty. There is no second grader, so the "right answer" is one person's judgment.
+
+## Set 3 and set 4: ten more postings, December 28, 2026
+
+I graded these from the posting text first, then ran the grader blind. v1.3 and v1.4 once each; v1.5 three times. Company names are left out. Work type or pay ranges are paraphrased from what I read on a job board, not from the employer's own site.
+
+| # | Role type | Years asked | Location | Posted base | Facts the rules use | My grade | v1.3 | v1.4 | v1.5 (3 runs) |
+|---|---|---|---|---|---|---|---|---|---|
+| 21 | PM, internal sales tools at a payments company | 1+ required, 5+ preferred | Hybrid, one city | $130K-$194K | Works closely with sales and several risk and legal teams; Salesforce and AI-agent experience preferred; benefits without detail | B- | A | B+ | A, B+, A |
+| 22 | PM, restaurant software dashboard | 4+ | Hybrid, one city | $185K-$215K + stock | "Technically fluent," high-level APIs; restaurant experience a plus; benefits listed | B+ | A | B- | A, A, A |
+| 23 | PM/builder, restaurant catering | 5+ | Remote, optional hybrid | $120K-$140K | Design portfolio required; designer, PM and engineer in one role; partners with sales; benefits not shown | Pass | Pass | Pass | Pass, Pass, Pass |
+| 24 | PM, manufacturing data platforms | 4+ | Remote on job board | $100K-$160K + bonus | Required hands-on database experience (two systems), fluent SQL and enterprise-integration skills; travel up to 15% | Pass | C | C | Pass, Pass, Pass |
+| 25 | PM, HR technology | 6+ required | Remote | $310K-$545K | Enterprise HR applications portfolio; benefits not shown | Pass | Pass | Pass | B+, B+, Pass |
+| 26 | PM, merchant financing | 2-4 | Fully remote | $150K-$220K | Fintech preferred; "SQL fluency" and API docs expected; AI-tool comfort wanted | A | B- | B- | A, A, A |
+| 27 | PM, shipping app and devices | 3+ | State only; work type not in my notes (I saw "onsite" on the board) | $110K-$140K | Several preferred skills I lack (mobile releases, device SDKs, shipping); package unknown | B- | C | C | A, A, A |
+| 28 | Digital PM, retailer | 3+ | Remote on job board | not listed | Coaches other PMs; leans toward product operations; benefits listed | C | C | B- | B+, C, A |
+| 29 | PM, IT reseller platform | 1-3+ | Remote | $120K-$200K incl. bonus | Travel up to 25%; laundry-list requirements; benefits general | Pass | B+ | A | B+, B+, B+ |
+| 30 | Strategy and operations, payments company | 5+ required | US, remote only far from offices | $159K-$239K | Strategy role, not PM | Pass | Pass | Pass | Pass, Pass, Pass |
+
+**Exact matches (of 10):** v1.3 4, v1.4 3, v1.5 4, 5 and 5 across three runs.
+
+**What these showed.**
+- Across all three versions the grader grades higher than I do when something feels off to me: on-site, laundry-list requirements, heavy travel, a product built for a sales team, unlisted pay.
+- Number 27: the recorded text did not say on-site, so the grader treated work type as unknown. If it had been on-site and outside my radius, the right grade is a Pass. This is a data problem, not a rules problem.
+- v1.5 is steadier from run to run (seven of ten postings got the same grade all three times), but not closer to me.
+- I wrote the v1.5 rules after seeing these ten, so this is not a clean test.
