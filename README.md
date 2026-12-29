@@ -8,7 +8,7 @@ I wrote the criteria and graded every posting myself.
 
 ## How it works
 
-1. **The rules.** Hard filters (location, required years, estimated pay, migration-heavy roles, explicitly sales-driven roles) that turn a posting into a Pass. Soft flags that each count one (sales language, unknown package, travel over 10%, and so on). Stretch items that cap a grade at B-. Boosts that cancel a flag. A grade table from A down to Pass. See [grader_instructions.md](grader_instructions.md).
+1. **The rules.** Hard filters (location, required years, estimated pay, migration-heavy roles, explicitly sales-driven roles) that turn a posting into a Pass. Soft flags that each count one (sales language, unknown package, travel over 10%, a required skill I lack, and so on). Offsets and boosts that cancel a flag. (Through v1.4, a required skill I lacked capped the grade at B-. v1.5 removed that cap.) A grade table from A down to Pass. See [grader_instructions.md](grader_instructions.md).
 2. **The key.** I graded each posting myself, from the posting text only, before looking at what the model said.
 3. **The run.** A fresh Claude model sees only the instructions and the facts from one posting at a time, so it can't lean on anything else I told it.
 4. **The score.** Exact matches, and matches within one grade step. My bar was 7 of 10 exact and 9 of 10 within one, and never grading a Pass as an A or B+.
@@ -25,8 +25,8 @@ I tuned the rules on the first ten postings, then tested on ten it had never see
 | v1.1 | Added a stretch item for required skills I lack, and a boost for strong duty matches | 7 | 10 |
 | v1.2 | Expanded my strengths list to everything my resume supports | 6 | 9 |
 | v1.3 | Clarified that prototyping with AI coding tools is not engineering fluency | 8 | 10 |
-| v1.4 | Fixed how "years" wording is read (soft vs. required) | see below | |
-| v1.5 | No cap on required-skill gaps; travel, sales-word and boost rules; run three times | see below | |
+| v1.4 | Fixed how "years" wording is read (soft vs. required) | see below | see below |
+| v1.5 | No cap on required-skill gaps; travel, sales-word and boost rules; run three times | see below | see below |
 
 On the ten postings it had never seen, v1.3 scored **3 exact and 8 within one**. That misses my bar. No Pass was graded as an A or B+, so the safety rule held. The full tables are in [postings_and_grades.md](postings_and_grades.md).
 
@@ -46,7 +46,7 @@ On the ten postings it had never seen, v1.3 scored **3 exact and 8 within one**.
 ## Limitations
 
 - One person graded everything. The "right answer" is my judgment, not a ground truth.
-- Twenty postings is a small sample, and ten of them were used for tuning.
+- Thirty postings is a small sample. The first ten were used to tune v1.1 to v1.3, and the last ten were used to write v1.5, so none of those scores is a clean test of v1.5.
 - The scores were produced with my own candidate profile, which I haven't published. The profile in the instructions here is an example; your results will differ.
 - The grader is a written prompt and a model, not code. It is not a production system.
 - A model's answers can vary from run to run. The first three versions were run once; v1.5 was run three times per posting.
